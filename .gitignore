@@ -134,8 +134,8 @@ celerybeat.pid
 # SageMath parsed files
 *.sage.py
 
-# Environments
-.env
+# Environments - Comment out .env to include it for out-of-the-box setup
+# .env
 .envrc
 .venv
 env/
